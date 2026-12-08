@@ -1,0 +1,3 @@
+MochaWaffles_LTR329 KEYWORD1
+get_data    KEYWORD2
+set_gain    KEYWORD2
